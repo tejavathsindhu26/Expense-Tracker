@@ -1,0 +1,137 @@
+/* Background */
+body {
+  background-color: #121212;
+  color: white;
+  font-family: "Segoe UI", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Main Container */
+.container {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+/* Heading */
+h1 {
+  text-align: center;
+  color: #00e5ff;
+  margin-bottom: 20px;
+}
+
+/* Total Expense Box */
+.total-box {
+  background: linear-gradient(135deg, #00e5ff, #0066ff);
+  color: white;
+  text-align: center;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/* Form Section */
+.form-section {
+  background: #1e1e1e;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+/* Input Fields */
+.form-control {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: 2px solid #00e5ff;
+  background: #2a2a2a;
+  color: white;
+  box-sizing: border-box;
+}
+
+.form-control:focus {
+  outline: none;
+  border-color: #00ff88;
+  box-shadow: 0 0 8px #00ff88;
+}
+
+/* Buttons */
+.btn-success {
+  background: #00c853;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.btn-success:hover {
+  background: #00e676;
+}
+
+.btn-warning {
+  background: #ffab00;
+  color: black;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.btn-warning:hover {
+  background: #ffd54f;
+}
+
+.btn-danger {
+  background: #ff1744;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-left: 5px;
+}
+
+.btn-danger:hover {
+  background: #ff4569;
+}
+
+/* Table */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #1e1e1e;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.table th {
+  background: #00e5ff;
+  color: black;
+  padding: 12px;
+}
+
+.table td {
+  padding: 12px;
+  text-align: center;
+  border-bottom: 1px solid #333;
+}
+
+.table tr:hover {
+  background: #2a2a2a;
+}
+
+
+.edit-box {
+  background: #1e1e1e;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
